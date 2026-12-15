@@ -3,7 +3,7 @@
 
 package:
   name: r-box.linters
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4860f97fa1c6f835c88aab97295ba560da8cd5e73ea046d6f3df00d906b33eb5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
